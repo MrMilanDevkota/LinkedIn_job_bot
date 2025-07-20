@@ -1,0 +1,885 @@
+2025-06-17 16:27:14,028 - src.services.llm_service - ERROR - GOOGLE_API_KEY is not set in .env. Cannot initialize LLM.
+2025-06-17 16:27:14,028 - src.services.data_service - INFO - User profile loaded successfully.
+2025-06-17 16:27:14,028 - src.controllers.main_controller - INFO - Starting LinkedIn Job Application Bot...
+2025-06-17 16:27:14,028 - src.controllers.main_controller - CRITICAL - An unrecoverable error occurred: 'BrowserService' object has no attribute 'setup_driver'
+Traceback (most recent call last):
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/main_controller.py", line 33, in run
+    self.browser_service.setup_driver()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'BrowserService' object has no attribute 'setup_driver'
+2025-06-17 16:27:14,029 - __main__ - CRITICAL - An unhandled exception occurred in main: 'BrowserService' object has no attribute 'quit_driver'
+Traceback (most recent call last):
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/main_controller.py", line 33, in run
+    self.browser_service.setup_driver()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'BrowserService' object has no attribute 'setup_driver'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/main_controller.py", line 79, in run
+    self.browser_service.take_screenshot("fatal_error.png")
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'BrowserService' object has no attribute 'take_screenshot'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/main.py", line 15, in <module>
+    main_controller.run()
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/main_controller.py", line 81, in run
+    self.browser_service.quit_driver()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'BrowserService' object has no attribute 'quit_driver'
+2025-06-17 16:27:14,029 - __main__ - INFO - Application terminated.
+2025-06-17 16:28:32,329 - src.services.llm_service - INFO - Setting up Google Gemini LLM...
+2025-06-17 16:28:32,338 - src.services.llm_service - INFO - Google Gemini LLM initialized.
+2025-06-17 16:28:32,338 - src.services.data_service - INFO - User profile loaded successfully.
+2025-06-17 16:28:32,338 - src.controllers.main_controller - INFO - Starting LinkedIn Job Application Bot...
+2025-06-17 16:28:32,338 - src.controllers.main_controller - CRITICAL - An unrecoverable error occurred: 'BrowserService' object has no attribute 'setup_driver'
+Traceback (most recent call last):
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/main_controller.py", line 33, in run
+    self.browser_service.setup_driver()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'BrowserService' object has no attribute 'setup_driver'
+2025-06-17 16:28:32,338 - __main__ - CRITICAL - An unhandled exception occurred in main: 'BrowserService' object has no attribute 'quit_driver'
+Traceback (most recent call last):
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/main_controller.py", line 33, in run
+    self.browser_service.setup_driver()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'BrowserService' object has no attribute 'setup_driver'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/main_controller.py", line 79, in run
+    self.browser_service.take_screenshot("fatal_error.png")
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'BrowserService' object has no attribute 'take_screenshot'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/main.py", line 15, in <module>
+    main_controller.run()
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/main_controller.py", line 81, in run
+    self.browser_service.quit_driver()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'BrowserService' object has no attribute 'quit_driver'
+2025-06-17 16:28:32,339 - __main__ - INFO - Application terminated.
+2025-06-17 16:29:36,198 - src.services.llm_service - INFO - Setting up Google Gemini LLM...
+2025-06-17 16:29:36,206 - src.services.llm_service - INFO - Google Gemini LLM initialized.
+2025-06-17 16:29:36,206 - src.services.data_service - INFO - User profile loaded successfully.
+2025-06-17 16:29:36,206 - src.controllers.main_controller - INFO - Starting LinkedIn Job Application Bot...
+2025-06-17 16:29:36,206 - src.services.browser_service - INFO - Setting up Chrome WebDriver...
+2025-06-17 16:29:36,206 - WDM - INFO - ====== WebDriver manager ======
+2025-06-17 16:29:36,423 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-06-17 16:29:36,740 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-06-17 16:29:37,037 - WDM - INFO - There is no [mac64] chromedriver "137.0.7151.70" for browser google-chrome "137.0.7151" in cache
+2025-06-17 16:29:37,067 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-06-17 16:29:37,782 - WDM - INFO - WebDriver version 137.0.7151.70 selected
+2025-06-17 16:29:37,783 - WDM - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/137.0.7151.70/mac-arm64/chromedriver-mac-arm64.zip
+2025-06-17 16:29:37,783 - WDM - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/137.0.7151.70/mac-arm64/chromedriver-mac-arm64.zip
+2025-06-17 16:29:37,937 - WDM - INFO - Driver downloading response is 200
+2025-06-17 16:29:39,551 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-06-17 16:29:39,890 - WDM - INFO - Driver has been saved in cache [/Users/mac/.wdm/drivers/chromedriver/mac64/137.0.7151.70]
+2025-06-17 16:29:41,860 - src.services.browser_service - INFO - WebDriver setup complete.
+2025-06-17 16:29:41,861 - src.controllers.main_controller - INFO - Phase 1: Authentication
+2025-06-17 16:29:41,861 - src.controllers.auth_controller - INFO - Attempting to log in with cookies...
+2025-06-17 16:29:41,861 - src.controllers.main_controller - CRITICAL - An unrecoverable error occurred: type object 'Config' has no attribute 'LINKEDIN_BASE_URL'
+Traceback (most recent call last):
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/main_controller.py", line 37, in run
+    if not self.auth_controller.login():
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/auth_controller.py", line 17, in login
+    if self._login_with_cookies():
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/auth_controller.py", line 26, in _login_with_cookies
+    self.browser.navigate_to(Config.LINKEDIN_BASE_URL)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: type object 'Config' has no attribute 'LINKEDIN_BASE_URL'
+2025-06-17 16:29:42,097 - src.services.browser_service - INFO - Screenshot saved to /Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/data/logs/fatal_error.png
+2025-06-17 16:29:42,097 - src.services.browser_service - INFO - Quitting WebDriver...
+2025-06-17 16:29:42,168 - src.services.data_service - INFO - Application history saved successfully.
+2025-06-17 16:29:42,168 - src.controllers.main_controller - INFO - Bot execution finished.
+2025-06-17 16:29:42,168 - __main__ - INFO - Application terminated.
+2025-06-17 16:32:02,366 - src.services.llm_service - INFO - Setting up Google Gemini LLM...
+2025-06-17 16:32:02,374 - src.services.llm_service - INFO - Google Gemini LLM initialized.
+2025-06-17 16:32:02,374 - src.services.data_service - INFO - User profile loaded successfully.
+2025-06-17 16:32:02,374 - src.controllers.main_controller - INFO - Starting LinkedIn Job Application Bot...
+2025-06-17 16:32:02,374 - src.services.browser_service - INFO - Setting up Safari WebDriver...
+2025-06-17 16:32:03,916 - src.services.browser_service - INFO - WebDriver setup complete.
+2025-06-17 16:32:03,917 - src.controllers.main_controller - INFO - Phase 1: Authentication
+2025-06-17 16:32:03,917 - src.controllers.auth_controller - INFO - Attempting to log in with cookies...
+2025-06-17 16:32:03,917 - src.controllers.main_controller - CRITICAL - An unrecoverable error occurred: type object 'Config' has no attribute 'LINKEDIN_BASE_URL'
+Traceback (most recent call last):
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/main_controller.py", line 37, in run
+    if not self.auth_controller.login():
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/auth_controller.py", line 17, in login
+    if self._login_with_cookies():
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/auth_controller.py", line 26, in _login_with_cookies
+    self.browser.navigate_to(Config.LINKEDIN_BASE_URL)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: type object 'Config' has no attribute 'LINKEDIN_BASE_URL'
+2025-06-17 16:32:04,208 - src.services.browser_service - INFO - Screenshot saved to /Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/data/logs/fatal_error.png
+2025-06-17 16:32:04,208 - src.services.browser_service - INFO - Quitting WebDriver...
+2025-06-17 16:32:04,430 - src.services.data_service - INFO - Application history saved successfully.
+2025-06-17 16:32:04,430 - src.controllers.main_controller - INFO - Bot execution finished.
+2025-06-17 16:32:04,430 - __main__ - INFO - Application terminated.
+2025-07-14 06:43:10,316 - src.services.llm_service - INFO - Setting up Google Gemini LLM...
+2025-07-14 06:43:10,326 - src.services.llm_service - INFO - Google Gemini LLM initialized.
+2025-07-14 06:43:10,326 - src.services.data_service - INFO - User profile loaded successfully.
+2025-07-14 06:43:10,327 - src.controllers.main_controller - INFO - Starting LinkedIn Job Application Bot...
+2025-07-14 06:43:10,327 - src.services.browser_service - INFO - Setting up Safari WebDriver...
+2025-07-14 06:43:11,802 - src.services.browser_service - INFO - WebDriver setup complete.
+2025-07-14 06:43:11,802 - src.controllers.main_controller - INFO - Phase 1: Authentication
+2025-07-14 06:43:11,803 - src.controllers.auth_controller - INFO - Attempting to log in with cookies...
+2025-07-14 06:43:11,803 - src.controllers.main_controller - CRITICAL - An unrecoverable error occurred: type object 'Config' has no attribute 'LINKEDIN_BASE_URL'
+Traceback (most recent call last):
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/main_controller.py", line 37, in run
+    if not self.auth_controller.login():
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/auth_controller.py", line 17, in login
+    if self._login_with_cookies():
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/auth_controller.py", line 26, in _login_with_cookies
+    self.browser.navigate_to(Config.LINKEDIN_BASE_URL)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: type object 'Config' has no attribute 'LINKEDIN_BASE_URL'
+2025-07-14 06:43:12,046 - src.services.browser_service - INFO - Screenshot saved to /Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/data/logs/fatal_error.png
+2025-07-14 06:43:12,047 - src.services.browser_service - INFO - Quitting WebDriver...
+2025-07-14 06:43:12,056 - src.services.data_service - INFO - Application history saved successfully.
+2025-07-14 06:43:12,056 - src.controllers.main_controller - INFO - Bot execution finished.
+2025-07-14 06:43:12,056 - __main__ - INFO - Application terminated.
+2025-07-14 06:44:04,430 - src.services.llm_service - INFO - Setting up Google Gemini LLM...
+2025-07-14 06:44:04,438 - src.services.llm_service - INFO - Google Gemini LLM initialized.
+2025-07-14 06:44:04,439 - src.services.data_service - INFO - User profile loaded successfully.
+2025-07-14 06:44:04,439 - src.controllers.main_controller - INFO - Starting LinkedIn Job Application Bot...
+2025-07-14 06:44:04,439 - src.services.browser_service - INFO - Setting up Safari WebDriver...
+2025-07-14 06:44:05,060 - src.services.browser_service - INFO - WebDriver setup complete.
+2025-07-14 06:44:05,060 - src.controllers.main_controller - INFO - Phase 1: Authentication
+2025-07-14 06:44:05,060 - src.controllers.auth_controller - INFO - Attempting to log in with cookies...
+2025-07-14 06:44:05,060 - src.services.browser_service - INFO - Navigating to: None
+2025-07-14 06:44:05,061 - src.controllers.main_controller - CRITICAL - An unrecoverable error occurred: Message: Required parameter 'url' has incorrect type: expected string.
+Traceback (most recent call last):
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/main_controller.py", line 37, in run
+    if not self.auth_controller.login():
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/auth_controller.py", line 17, in login
+    if self._login_with_cookies():
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/auth_controller.py", line 26, in _login_with_cookies
+    self.browser.navigate_to(Config.LINKEDIN_BASE_URL)
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/services/browser_service.py", line 46, in navigate_to
+    self.driver.get(url)
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/.venv/lib/python3.11/site-packages/selenium/webdriver/remote/webdriver.py", line 472, in get
+    self.execute(Command.GET, {"url": url})
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/.venv/lib/python3.11/site-packages/selenium/webdriver/remote/webdriver.py", line 447, in execute
+    self.error_handler.check_response(response)
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/.venv/lib/python3.11/site-packages/selenium/webdriver/remote/errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidArgumentException: Message: Required parameter 'url' has incorrect type: expected string.
+
+2025-07-14 06:44:05,316 - src.services.browser_service - INFO - Screenshot saved to /Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/data/logs/fatal_error.png
+2025-07-14 06:44:05,316 - src.services.browser_service - INFO - Quitting WebDriver...
+2025-07-14 06:44:05,526 - src.services.data_service - INFO - Application history saved successfully.
+2025-07-14 06:44:05,526 - src.controllers.main_controller - INFO - Bot execution finished.
+2025-07-14 06:44:05,526 - __main__ - INFO - Application terminated.
+2025-07-14 06:44:42,945 - src.services.llm_service - INFO - Setting up Google Gemini LLM...
+2025-07-14 06:44:42,951 - src.services.llm_service - INFO - Google Gemini LLM initialized.
+2025-07-14 06:44:42,951 - src.services.data_service - INFO - User profile loaded successfully.
+2025-07-14 06:44:42,951 - src.controllers.main_controller - INFO - Starting LinkedIn Job Application Bot...
+2025-07-14 06:44:42,951 - src.services.browser_service - INFO - Setting up Safari WebDriver...
+2025-07-14 06:44:43,567 - src.services.browser_service - INFO - WebDriver setup complete.
+2025-07-14 06:44:43,568 - src.controllers.main_controller - INFO - Phase 1: Authentication
+2025-07-14 06:44:43,568 - src.controllers.auth_controller - INFO - Attempting to log in with cookies...
+2025-07-14 06:44:43,568 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com
+2025-07-14 06:44:44,468 - src.utils.helpers - INFO - Pausing for 3.76 seconds...
+2025-07-14 06:44:48,237 - src.services.browser_service - INFO - No cookies file found or driver not initialized.
+2025-07-14 06:44:48,237 - src.controllers.auth_controller - WARNING - Cookie login failed or cookies not valid.
+2025-07-14 06:44:48,237 - src.controllers.auth_controller - INFO - Cookie login failed or cookies not found. Attempting login with credentials...
+2025-07-14 06:44:48,237 - src.controllers.auth_controller - INFO - Logging in with credentials...
+2025-07-14 06:44:48,237 - src.controllers.main_controller - CRITICAL - An unrecoverable error occurred: type object 'Config' has no attribute 'LINKEDIN_LOGIN_URL'
+Traceback (most recent call last):
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/main_controller.py", line 37, in run
+    if not self.auth_controller.login():
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/auth_controller.py", line 21, in login
+    return self._login_with_credentials()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/auth_controller.py", line 42, in _login_with_credentials
+    self.browser.navigate_to(Config.LINKEDIN_LOGIN_URL)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: type object 'Config' has no attribute 'LINKEDIN_LOGIN_URL'
+2025-07-14 06:44:48,343 - src.services.browser_service - INFO - Screenshot saved to /Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/data/logs/fatal_error.png
+2025-07-14 06:44:48,343 - src.services.browser_service - INFO - Quitting WebDriver...
+2025-07-14 06:44:48,559 - src.services.data_service - INFO - Application history saved successfully.
+2025-07-14 06:44:48,559 - src.controllers.main_controller - INFO - Bot execution finished.
+2025-07-14 06:44:48,559 - __main__ - INFO - Application terminated.
+2025-07-14 06:45:09,794 - src.services.llm_service - INFO - Setting up Google Gemini LLM...
+2025-07-14 06:45:09,801 - src.services.llm_service - INFO - Google Gemini LLM initialized.
+2025-07-14 06:45:09,801 - src.services.data_service - INFO - User profile loaded successfully.
+2025-07-14 06:45:09,801 - src.controllers.main_controller - INFO - Starting LinkedIn Job Application Bot...
+2025-07-14 06:45:09,801 - src.services.browser_service - INFO - Setting up Safari WebDriver...
+2025-07-14 06:45:10,405 - src.services.browser_service - INFO - WebDriver setup complete.
+2025-07-14 06:45:10,405 - src.controllers.main_controller - INFO - Phase 1: Authentication
+2025-07-14 06:45:10,405 - src.controllers.auth_controller - INFO - Attempting to log in with cookies...
+2025-07-14 06:45:10,406 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com
+2025-07-14 06:45:11,127 - src.utils.helpers - INFO - Pausing for 2.66 seconds...
+2025-07-14 06:45:13,795 - src.services.browser_service - INFO - No cookies file found or driver not initialized.
+2025-07-14 06:45:13,795 - src.controllers.auth_controller - WARNING - Cookie login failed or cookies not valid.
+2025-07-14 06:45:13,795 - src.controllers.auth_controller - INFO - Cookie login failed or cookies not found. Attempting login with credentials...
+2025-07-14 06:45:13,795 - src.controllers.auth_controller - INFO - Logging in with credentials...
+2025-07-14 06:45:13,795 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com/login
+2025-07-14 06:45:14,936 - src.utils.helpers - INFO - Pausing for 3.96 seconds...
+2025-07-14 06:45:18,922 - src.utils.helpers - INFO - Pausing for 0.54 seconds...
+2025-07-14 06:45:19,727 - src.services.browser_service - INFO - Entered text 'your_linkedin_email@example.com' into id=username
+2025-07-14 06:45:19,727 - src.utils.helpers - INFO - Pausing for 1.45 seconds...
+2025-07-14 06:45:21,211 - src.utils.helpers - INFO - Pausing for 0.55 seconds...
+2025-07-14 06:45:21,847 - src.services.browser_service - INFO - Entered text 'your_linkedin_password' into id=password
+2025-07-14 06:45:21,848 - src.utils.helpers - INFO - Pausing for 1.33 seconds...
+2025-07-14 06:45:23,232 - src.services.browser_service - INFO - Clicked element: css selector=button[type='submit']
+2025-07-14 06:45:23,232 - src.utils.helpers - INFO - Pausing for 1.68 seconds...
+2025-07-14 06:45:40,307 - src.services.browser_service - WARNING - URL did not contain 'linkedin.com/feed' within 15 seconds. Current URL: https://www.linkedin.com/login
+2025-07-14 06:45:40,308 - src.controllers.auth_controller - ERROR - Login with credentials failed: Did not reach feed page.
+2025-07-14 06:45:40,443 - src.services.browser_service - INFO - Screenshot saved to /Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/data/logs/login_failed.png
+2025-07-14 06:45:40,447 - src.controllers.main_controller - CRITICAL - Failed to log in to LinkedIn. Exiting.
+2025-07-14 06:45:40,538 - src.services.browser_service - INFO - Screenshot saved to /Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/data/logs/final_login_fail.png
+2025-07-14 06:45:40,539 - src.services.browser_service - INFO - Quitting WebDriver...
+2025-07-14 06:45:40,765 - src.services.data_service - INFO - Application history saved successfully.
+2025-07-14 06:45:40,765 - src.controllers.main_controller - INFO - Bot execution finished.
+2025-07-14 06:45:40,765 - __main__ - INFO - Application terminated.
+2025-07-14 09:01:06,879 - src.app - INFO - Started job application process with ID: e4ae6482-b941-4013-b8e4-1bbf6a45f31d
+2025-07-14 09:01:06,885 - src.app - INFO - Starting job application for job_id: e4ae6482-b941-4013-b8e4-1bbf6a45f31d
+2025-07-14 09:01:06,885 - src.services.job_runner_service - INFO - Starting job application process for job_id: e4ae6482-b941-4013-b8e4-1bbf6a45f31d
+2025-07-14 09:01:06,885 - src.services.llm_service - INFO - Setting up Google Gemini LLM...
+2025-07-14 09:01:06,913 - src.services.llm_service - INFO - Google Gemini LLM initialized.
+2025-07-14 09:01:06,913 - src.services.data_service - INFO - User profile loaded successfully from file.
+2025-07-14 09:01:06,914 - src.controllers.main_controller - INFO - Starting LinkedIn Job Application Bot with dynamic parameters...
+2025-07-14 09:01:06,914 - src.services.browser_service - INFO - Setting up Safari WebDriver...
+2025-07-14 09:01:08,050 - src.services.browser_service - INFO - WebDriver setup complete.
+2025-07-14 09:01:08,050 - src.controllers.main_controller - INFO - Phase 1: Authentication
+2025-07-14 09:01:08,050 - src.controllers.auth_controller - INFO - Attempting to log in with cookies...
+2025-07-14 09:01:08,050 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com
+2025-07-14 09:01:08,752 - src.utils.helpers - INFO - Pausing for 2.70 seconds...
+2025-07-14 09:01:11,461 - src.services.browser_service - INFO - No cookies file found or driver not initialized.
+2025-07-14 09:01:11,461 - src.controllers.auth_controller - WARNING - Cookie login failed or cookies not valid.
+2025-07-14 09:01:11,461 - src.controllers.auth_controller - INFO - Cookie login failed or cookies not found. Attempting login with credentials...
+2025-07-14 09:01:11,461 - src.controllers.auth_controller - INFO - Logging in with credentials...
+2025-07-14 09:01:11,461 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com/login
+2025-07-14 09:01:12,706 - src.utils.helpers - INFO - Pausing for 2.59 seconds...
+2025-07-14 09:01:15,319 - src.utils.helpers - INFO - Pausing for 0.55 seconds...
+2025-07-14 09:01:16,056 - src.services.browser_service - INFO - Entered text 'your_linkedin_email@example.com' into id=username
+2025-07-14 09:01:16,056 - src.utils.helpers - INFO - Pausing for 1.13 seconds...
+2025-07-14 09:01:17,198 - src.utils.helpers - INFO - Pausing for 0.90 seconds...
+2025-07-14 09:01:18,169 - src.services.browser_service - INFO - Entered text 'your_linkedin_password' into id=password
+2025-07-14 09:01:18,169 - src.utils.helpers - INFO - Pausing for 1.30 seconds...
+2025-07-14 09:01:19,533 - src.services.browser_service - INFO - Clicked element: css selector=button[type='submit']
+2025-07-14 09:01:19,533 - src.utils.helpers - INFO - Pausing for 1.45 seconds...
+2025-07-14 09:01:36,246 - src.services.browser_service - WARNING - URL did not contain 'linkedin.com/feed' within 15 seconds. Current URL: https://www.linkedin.com/checkpoint/lg/login-submit
+2025-07-14 09:01:36,247 - src.controllers.auth_controller - ERROR - Login with credentials failed: Did not reach feed page.
+2025-07-14 09:01:36,372 - src.services.browser_service - INFO - Screenshot saved to /Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/data/logs/login_failed.png
+2025-07-14 09:01:36,376 - src.controllers.auth_controller - ERROR - LinkedIn security challenge detected (CAPTCHA/MFA). Manual intervention needed.
+2025-07-14 09:01:36,376 - src.controllers.main_controller - CRITICAL - Failed to log in to LinkedIn. Exiting.
+2025-07-14 09:01:36,474 - src.services.browser_service - INFO - Screenshot saved to /Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/data/logs/final_login_fail.png
+2025-07-14 09:01:36,474 - src.services.browser_service - INFO - Quitting WebDriver...
+2025-07-14 09:01:36,702 - src.services.data_service - INFO - Application history saved successfully.
+2025-07-14 09:01:36,703 - src.controllers.main_controller - INFO - Bot execution finished.
+2025-07-14 09:01:36,703 - src.services.job_runner_service - INFO - Job application process completed for job_id: e4ae6482-b941-4013-b8e4-1bbf6a45f31d
+2025-07-14 09:01:36,703 - src.app - INFO - Job application completed for job_id: e4ae6482-b941-4013-b8e4-1bbf6a45f31d
+2025-07-14 09:01:52,473 - src.app - INFO - Started job application process with ID: 169fb639-d8e3-4893-ba45-9e5faecb6aa7
+2025-07-14 09:01:52,478 - src.app - INFO - Starting job application for job_id: 169fb639-d8e3-4893-ba45-9e5faecb6aa7
+2025-07-14 09:01:52,478 - src.services.job_runner_service - INFO - Starting job application process for job_id: 169fb639-d8e3-4893-ba45-9e5faecb6aa7
+2025-07-14 09:01:52,478 - src.services.llm_service - INFO - Setting up Google Gemini LLM...
+2025-07-14 09:01:52,490 - src.services.llm_service - INFO - Google Gemini LLM initialized.
+2025-07-14 09:01:52,490 - src.services.data_service - INFO - User profile loaded successfully from file.
+2025-07-14 09:01:52,490 - src.controllers.main_controller - INFO - Starting LinkedIn Job Application Bot with dynamic parameters...
+2025-07-14 09:01:52,490 - src.services.browser_service - INFO - Setting up Safari WebDriver...
+2025-07-14 09:01:53,120 - src.services.browser_service - INFO - WebDriver setup complete.
+2025-07-14 09:01:53,120 - src.controllers.main_controller - INFO - Phase 1: Authentication
+2025-07-14 09:01:53,120 - src.controllers.auth_controller - INFO - Attempting to log in with cookies...
+2025-07-14 09:01:53,120 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com
+2025-07-14 09:01:53,771 - src.utils.helpers - INFO - Pausing for 2.09 seconds...
+2025-07-14 09:01:55,868 - src.services.browser_service - INFO - No cookies file found or driver not initialized.
+2025-07-14 09:01:55,868 - src.controllers.auth_controller - WARNING - Cookie login failed or cookies not valid.
+2025-07-14 09:01:55,868 - src.controllers.auth_controller - INFO - Cookie login failed or cookies not found. Attempting login with credentials...
+2025-07-14 09:01:55,868 - src.controllers.auth_controller - INFO - Logging in with credentials...
+2025-07-14 09:01:55,868 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com/login
+2025-07-14 09:01:57,057 - src.utils.helpers - INFO - Pausing for 3.36 seconds...
+2025-07-14 09:02:00,435 - src.utils.helpers - INFO - Pausing for 0.55 seconds...
+2025-07-14 09:02:01,129 - src.services.browser_service - INFO - Entered text 'your_linkedin_email@example.com' into id=username
+2025-07-14 09:02:01,130 - src.utils.helpers - INFO - Pausing for 0.66 seconds...
+2025-07-14 09:02:01,810 - src.utils.helpers - INFO - Pausing for 0.78 seconds...
+2025-07-14 09:02:02,659 - src.services.browser_service - INFO - Entered text 'your_linkedin_password' into id=password
+2025-07-14 09:02:02,660 - src.utils.helpers - INFO - Pausing for 0.81 seconds...
+2025-07-14 09:02:42,687 - src.app - INFO - Started job application process with ID: 86c0f208-2ae5-4b62-97a7-576e1a65152c
+2025-07-14 09:02:42,689 - src.app - INFO - Starting job application for job_id: 86c0f208-2ae5-4b62-97a7-576e1a65152c
+2025-07-14 09:02:42,689 - src.services.job_runner_service - INFO - Starting job application process for job_id: 86c0f208-2ae5-4b62-97a7-576e1a65152c
+2025-07-14 09:02:42,690 - src.services.llm_service - INFO - Setting up Google Gemini LLM...
+2025-07-14 09:02:42,694 - src.services.llm_service - INFO - Google Gemini LLM initialized.
+2025-07-14 09:02:42,696 - src.services.data_service - INFO - User profile loaded successfully from file.
+2025-07-14 09:02:42,696 - src.controllers.main_controller - INFO - Starting LinkedIn Job Application Bot with dynamic parameters...
+2025-07-14 09:02:42,696 - src.services.browser_service - INFO - Setting up Safari WebDriver...
+2025-07-14 09:02:43,419 - src.services.browser_service - INFO - WebDriver setup complete.
+2025-07-14 09:02:43,419 - src.controllers.main_controller - INFO - Phase 1: Authentication
+2025-07-14 09:02:43,419 - src.controllers.auth_controller - INFO - Attempting to log in with cookies...
+2025-07-14 09:02:43,419 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com
+2025-07-14 09:02:44,063 - src.utils.helpers - INFO - Pausing for 3.12 seconds...
+2025-07-14 09:02:47,187 - src.services.browser_service - INFO - No cookies file found or driver not initialized.
+2025-07-14 09:02:47,187 - src.controllers.auth_controller - WARNING - Cookie login failed or cookies not valid.
+2025-07-14 09:02:47,187 - src.controllers.auth_controller - INFO - Cookie login failed or cookies not found. Attempting login with credentials...
+2025-07-14 09:02:47,187 - src.controllers.auth_controller - INFO - Logging in with credentials...
+2025-07-14 09:02:47,187 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com/login
+2025-07-14 09:02:48,407 - src.utils.helpers - INFO - Pausing for 2.29 seconds...
+2025-07-14 09:02:50,730 - src.utils.helpers - INFO - Pausing for 0.77 seconds...
+2025-07-14 09:02:51,636 - src.services.browser_service - INFO - Entered text 'your_linkedin_email@example.com' into id=username
+2025-07-14 09:02:51,637 - src.utils.helpers - INFO - Pausing for 0.88 seconds...
+2025-07-14 09:02:52,548 - src.utils.helpers - INFO - Pausing for 0.56 seconds...
+2025-07-14 09:03:25,748 - src.app - INFO - Started job application process with ID: 107fd16e-073a-49e4-b054-5f0a1857de28
+2025-07-14 09:03:25,750 - src.app - INFO - Starting job application for job_id: 107fd16e-073a-49e4-b054-5f0a1857de28
+2025-07-14 09:03:25,750 - src.services.job_runner_service - INFO - Starting job application process for job_id: 107fd16e-073a-49e4-b054-5f0a1857de28
+2025-07-14 09:03:25,750 - src.services.llm_service - INFO - Setting up Google Gemini LLM...
+2025-07-14 09:03:25,754 - src.services.llm_service - INFO - Google Gemini LLM initialized.
+2025-07-14 09:03:25,755 - src.services.data_service - INFO - User profile loaded successfully from file.
+2025-07-14 09:03:25,755 - src.controllers.main_controller - INFO - Starting LinkedIn Job Application Bot with dynamic parameters...
+2025-07-14 09:03:25,755 - src.services.browser_service - INFO - Setting up Safari WebDriver...
+2025-07-14 09:03:26,370 - src.services.browser_service - INFO - WebDriver setup complete.
+2025-07-14 09:03:26,370 - src.controllers.main_controller - INFO - Phase 1: Authentication
+2025-07-14 09:03:26,370 - src.controllers.auth_controller - INFO - Attempting to log in with cookies...
+2025-07-14 09:03:26,370 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com
+2025-07-14 09:03:26,990 - src.utils.helpers - INFO - Pausing for 3.08 seconds...
+2025-07-14 09:03:30,075 - src.services.browser_service - INFO - No cookies file found or driver not initialized.
+2025-07-14 09:03:30,075 - src.controllers.auth_controller - WARNING - Cookie login failed or cookies not valid.
+2025-07-14 09:03:30,075 - src.controllers.auth_controller - INFO - Cookie login failed or cookies not found. Attempting login with credentials...
+2025-07-14 09:03:30,075 - src.controllers.auth_controller - INFO - Logging in with credentials...
+2025-07-14 09:03:30,075 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com/login
+2025-07-14 09:03:31,244 - src.utils.helpers - INFO - Pausing for 3.57 seconds...
+2025-07-14 09:03:34,906 - src.utils.helpers - INFO - Pausing for 0.79 seconds...
+2025-07-14 09:03:35,917 - src.services.browser_service - INFO - Entered text 'your_linkedin_email@example.com' into id=username
+2025-07-14 09:03:35,917 - src.utils.helpers - INFO - Pausing for 0.80 seconds...
+2025-07-14 09:03:36,823 - src.utils.helpers - INFO - Pausing for 0.64 seconds...
+2025-07-14 09:03:37,579 - src.services.browser_service - INFO - Entered text 'your_linkedin_password' into id=password
+2025-07-14 09:03:37,579 - src.utils.helpers - INFO - Pausing for 1.33 seconds...
+2025-07-14 09:03:38,959 - src.services.browser_service - INFO - Clicked element: css selector=button[type='submit']
+2025-07-14 09:03:38,959 - src.utils.helpers - INFO - Pausing for 1.93 seconds...
+2025-07-14 09:04:03,483 - src.utils.helpers - WARNING - Attempt failed: HTTPConnectionPool(host='localhost', port=55170): Read timed out. (read timeout=120). Retrying in 2 seconds...
+2025-07-14 09:04:05,494 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 4 seconds...
+2025-07-14 09:04:09,500 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 8 seconds...
+2025-07-14 09:04:17,505 - src.utils.helpers - ERROR - Function find_element failed after 3 attempts.
+2025-07-14 09:04:17,506 - src.utils.helpers - WARNING - Attempt failed: Failed after 3 attempts.. Retrying in 2 seconds...
+2025-07-14 09:04:19,509 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 2 seconds...
+2025-07-14 09:04:21,516 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 4 seconds...
+2025-07-14 09:04:25,524 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 8 seconds...
+2025-07-14 09:04:33,526 - src.utils.helpers - ERROR - Function find_element failed after 3 attempts.
+2025-07-14 09:04:33,526 - src.utils.helpers - WARNING - Attempt failed: Failed after 3 attempts.. Retrying in 4 seconds...
+2025-07-14 09:04:37,529 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 2 seconds...
+2025-07-14 09:04:39,536 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 4 seconds...
+2025-07-14 09:04:43,541 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 8 seconds...
+2025-07-14 09:04:51,546 - src.utils.helpers - ERROR - Function find_element failed after 3 attempts.
+2025-07-14 09:04:51,546 - src.utils.helpers - WARNING - Attempt failed: Failed after 3 attempts.. Retrying in 8 seconds...
+2025-07-14 09:04:53,117 - src.controllers.auth_controller - ERROR - Error during credential login: HTTPConnectionPool(host='localhost', port=55267): Read timed out. (read timeout=120)
+2025-07-14 09:04:53,122 - src.services.browser_service - ERROR - Failed to take screenshot: Message: 
+
+2025-07-14 09:04:53,122 - src.controllers.main_controller - CRITICAL - Failed to log in to LinkedIn. Exiting.
+2025-07-14 09:04:53,124 - src.services.browser_service - ERROR - Failed to take screenshot: Message: 
+
+2025-07-14 09:04:53,124 - src.services.browser_service - INFO - Quitting WebDriver...
+2025-07-14 09:04:53,139 - src.services.data_service - INFO - Application history saved successfully.
+2025-07-14 09:04:53,140 - src.controllers.main_controller - INFO - Bot execution finished.
+2025-07-14 09:04:53,140 - src.services.job_runner_service - INFO - Job application process completed for job_id: 86c0f208-2ae5-4b62-97a7-576e1a65152c
+2025-07-14 09:04:53,140 - src.app - INFO - Job application completed for job_id: 86c0f208-2ae5-4b62-97a7-576e1a65152c
+2025-07-14 09:04:59,548 - src.utils.helpers - ERROR - Function click_element failed after 3 attempts.
+2025-07-14 09:04:59,548 - src.controllers.auth_controller - ERROR - Error during credential login: Failed after 3 attempts.
+2025-07-14 09:04:59,550 - src.services.browser_service - ERROR - Failed to take screenshot: Message: 
+
+2025-07-14 09:04:59,550 - src.controllers.main_controller - CRITICAL - Failed to log in to LinkedIn. Exiting.
+2025-07-14 09:04:59,551 - src.services.browser_service - ERROR - Failed to take screenshot: Message: 
+
+2025-07-14 09:04:59,551 - src.services.browser_service - INFO - Quitting WebDriver...
+2025-07-14 09:04:59,556 - src.services.data_service - INFO - Application history saved successfully.
+2025-07-14 09:04:59,556 - src.controllers.main_controller - INFO - Bot execution finished.
+2025-07-14 09:04:59,556 - src.services.job_runner_service - INFO - Job application process completed for job_id: 169fb639-d8e3-4893-ba45-9e5faecb6aa7
+2025-07-14 09:04:59,556 - src.app - INFO - Job application completed for job_id: 169fb639-d8e3-4893-ba45-9e5faecb6aa7
+2025-07-14 09:05:20,419 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'RemoteDisconnected('Remote end closed connection without response')': /session/3B2BB56B-5911-4A04-821E-FF84550A2AF7/url
+2025-07-14 09:05:20,421 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x113030490>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/3B2BB56B-5911-4A04-821E-FF84550A2AF7/url
+2025-07-14 09:05:20,422 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x113023610>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/3B2BB56B-5911-4A04-821E-FF84550A2AF7/url
+2025-07-14 09:05:20,423 - src.controllers.auth_controller - ERROR - Error during credential login: HTTPConnectionPool(host='localhost', port=55302): Max retries exceeded with url: /session/3B2BB56B-5911-4A04-821E-FF84550A2AF7/url (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x1130de7d0>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-07-14 09:05:20,424 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x11781eb90>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/3B2BB56B-5911-4A04-821E-FF84550A2AF7/screenshot
+2025-07-14 09:05:20,425 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x117820050>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/3B2BB56B-5911-4A04-821E-FF84550A2AF7/screenshot
+2025-07-14 09:05:20,425 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x117820c10>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/3B2BB56B-5911-4A04-821E-FF84550A2AF7/screenshot
+2025-07-14 09:05:20,426 - src.services.browser_service - ERROR - Failed to take screenshot: HTTPConnectionPool(host='localhost', port=55302): Max retries exceeded with url: /session/3B2BB56B-5911-4A04-821E-FF84550A2AF7/screenshot (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x117821290>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-07-14 09:05:20,426 - src.controllers.main_controller - CRITICAL - Failed to log in to LinkedIn. Exiting.
+2025-07-14 09:05:20,427 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x117821890>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/3B2BB56B-5911-4A04-821E-FF84550A2AF7/screenshot
+2025-07-14 09:05:20,428 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x117821ed0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/3B2BB56B-5911-4A04-821E-FF84550A2AF7/screenshot
+2025-07-14 09:05:20,430 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x117822550>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/3B2BB56B-5911-4A04-821E-FF84550A2AF7/screenshot
+2025-07-14 09:05:20,431 - src.services.browser_service - ERROR - Failed to take screenshot: HTTPConnectionPool(host='localhost', port=55302): Max retries exceeded with url: /session/3B2BB56B-5911-4A04-821E-FF84550A2AF7/screenshot (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x11290ec10>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-07-14 09:05:20,431 - src.services.browser_service - INFO - Quitting WebDriver...
+2025-07-14 09:05:20,432 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x1130f16d0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/3B2BB56B-5911-4A04-821E-FF84550A2AF7
+2025-07-14 09:05:20,432 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x1130f3e50>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/3B2BB56B-5911-4A04-821E-FF84550A2AF7
+2025-07-14 09:05:20,433 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x1130f11d0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/3B2BB56B-5911-4A04-821E-FF84550A2AF7
+2025-07-14 09:05:20,433 - src.services.data_service - INFO - Application history saved successfully.
+2025-07-14 09:05:20,433 - src.controllers.main_controller - INFO - Bot execution finished.
+2025-07-14 09:05:20,434 - src.services.job_runner_service - INFO - Job application process completed for job_id: 107fd16e-073a-49e4-b054-5f0a1857de28
+2025-07-14 09:05:20,434 - src.app - INFO - Job application completed for job_id: 107fd16e-073a-49e4-b054-5f0a1857de28
+2025-07-14 09:05:36,056 - src.app - INFO - Started job application process with ID: 8cc8bd8c-f253-4a4e-84ec-4bb6c3f691e1
+2025-07-14 09:05:36,063 - src.app - INFO - Starting job application for job_id: 8cc8bd8c-f253-4a4e-84ec-4bb6c3f691e1
+2025-07-14 09:05:36,063 - src.services.job_runner_service - INFO - Starting job application process for job_id: 8cc8bd8c-f253-4a4e-84ec-4bb6c3f691e1
+2025-07-14 09:05:36,063 - src.services.llm_service - INFO - Setting up Google Gemini LLM...
+2025-07-14 09:05:36,079 - src.services.llm_service - INFO - Google Gemini LLM initialized.
+2025-07-14 09:05:36,080 - src.services.data_service - INFO - User profile loaded successfully from file.
+2025-07-14 09:05:36,080 - src.controllers.main_controller - INFO - Starting LinkedIn Job Application Bot with dynamic parameters...
+2025-07-14 09:05:36,080 - src.services.browser_service - INFO - Setting up Safari WebDriver...
+2025-07-14 09:05:36,708 - src.services.browser_service - INFO - WebDriver setup complete.
+2025-07-14 09:05:36,709 - src.controllers.main_controller - INFO - Phase 1: Authentication
+2025-07-14 09:05:36,709 - src.controllers.auth_controller - INFO - Attempting to log in with cookies...
+2025-07-14 09:05:36,709 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com
+2025-07-14 09:05:37,423 - src.utils.helpers - INFO - Pausing for 3.28 seconds...
+2025-07-14 09:05:40,704 - src.services.browser_service - INFO - No cookies file found or driver not initialized.
+2025-07-14 09:05:40,704 - src.controllers.auth_controller - WARNING - Cookie login failed or cookies not valid.
+2025-07-14 09:05:40,704 - src.controllers.auth_controller - INFO - Cookie login failed or cookies not found. Attempting login with credentials...
+2025-07-14 09:05:40,704 - src.controllers.auth_controller - INFO - Logging in with credentials...
+2025-07-14 09:05:40,704 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com/login
+2025-07-14 09:05:41,756 - src.utils.helpers - INFO - Pausing for 3.51 seconds...
+2025-07-14 09:05:45,286 - src.utils.helpers - INFO - Pausing for 0.86 seconds...
+2025-07-14 09:05:46,298 - src.services.browser_service - INFO - Entered text 'pukar@chessdream@gmail.com' into id=username
+2025-07-14 09:05:46,298 - src.utils.helpers - INFO - Pausing for 1.22 seconds...
+2025-07-14 09:05:47,546 - src.utils.helpers - INFO - Pausing for 0.75 seconds...
+2025-07-14 09:05:48,360 - src.services.browser_service - INFO - Entered text 'Ai~/#*C3c'h2_V!' into id=password
+2025-07-14 09:05:48,361 - src.utils.helpers - INFO - Pausing for 0.62 seconds...
+2025-07-14 09:05:49,044 - src.services.browser_service - INFO - Clicked element: css selector=button[type='submit']
+2025-07-14 09:05:49,044 - src.utils.helpers - INFO - Pausing for 1.63 seconds...
+2025-07-14 09:06:00,835 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x104a445d0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/84AF3852-A7C7-4E8B-809F-6A418803158F/url
+2025-07-14 09:06:00,837 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x104b09dd0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/84AF3852-A7C7-4E8B-809F-6A418803158F/url
+2025-07-14 09:06:00,838 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x104b08490>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/84AF3852-A7C7-4E8B-809F-6A418803158F/url
+2025-07-14 09:06:00,839 - src.controllers.auth_controller - ERROR - Error during credential login: HTTPConnectionPool(host='localhost', port=55408): Max retries exceeded with url: /session/84AF3852-A7C7-4E8B-809F-6A418803158F/url (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x104b0ad50>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-07-14 09:06:00,841 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x104b0b990>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/84AF3852-A7C7-4E8B-809F-6A418803158F/screenshot
+2025-07-14 09:06:00,841 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x104b0bf50>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/84AF3852-A7C7-4E8B-809F-6A418803158F/screenshot
+2025-07-14 09:06:00,842 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x104b18710>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/84AF3852-A7C7-4E8B-809F-6A418803158F/screenshot
+2025-07-14 09:06:00,843 - src.services.browser_service - ERROR - Failed to take screenshot: HTTPConnectionPool(host='localhost', port=55408): Max retries exceeded with url: /session/84AF3852-A7C7-4E8B-809F-6A418803158F/screenshot (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x104b18e90>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-07-14 09:06:00,843 - src.controllers.main_controller - CRITICAL - Failed to log in to LinkedIn. Exiting.
+2025-07-14 09:06:00,844 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x104b19490>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/84AF3852-A7C7-4E8B-809F-6A418803158F/screenshot
+2025-07-14 09:06:00,844 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x104b19d90>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/84AF3852-A7C7-4E8B-809F-6A418803158F/screenshot
+2025-07-14 09:06:00,845 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x104b1a510>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/84AF3852-A7C7-4E8B-809F-6A418803158F/screenshot
+2025-07-14 09:06:00,846 - src.services.browser_service - ERROR - Failed to take screenshot: HTTPConnectionPool(host='localhost', port=55408): Max retries exceeded with url: /session/84AF3852-A7C7-4E8B-809F-6A418803158F/screenshot (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x104b1acd0>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-07-14 09:06:00,846 - src.services.browser_service - INFO - Quitting WebDriver...
+2025-07-14 09:06:00,847 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x104b1b590>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/84AF3852-A7C7-4E8B-809F-6A418803158F
+2025-07-14 09:06:00,847 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x104b1bcd0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/84AF3852-A7C7-4E8B-809F-6A418803158F
+2025-07-14 09:06:00,848 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x104b28490>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/84AF3852-A7C7-4E8B-809F-6A418803158F
+2025-07-14 09:06:00,849 - src.services.data_service - INFO - Application history saved successfully.
+2025-07-14 09:06:00,849 - src.controllers.main_controller - INFO - Bot execution finished.
+2025-07-14 09:06:00,849 - src.services.job_runner_service - INFO - Job application process completed for job_id: 8cc8bd8c-f253-4a4e-84ec-4bb6c3f691e1
+2025-07-14 09:06:00,849 - src.app - INFO - Job application completed for job_id: 8cc8bd8c-f253-4a4e-84ec-4bb6c3f691e1
+2025-07-14 09:06:13,358 - src.app - INFO - Started job application process with ID: 3554a24f-b48b-4b14-b7b9-f0a9bee89902
+2025-07-14 09:06:13,365 - src.app - INFO - Starting job application for job_id: 3554a24f-b48b-4b14-b7b9-f0a9bee89902
+2025-07-14 09:06:13,365 - src.services.job_runner_service - INFO - Starting job application process for job_id: 3554a24f-b48b-4b14-b7b9-f0a9bee89902
+2025-07-14 09:06:13,365 - src.services.llm_service - INFO - Setting up Google Gemini LLM...
+2025-07-14 09:06:13,381 - src.services.llm_service - INFO - Google Gemini LLM initialized.
+2025-07-14 09:06:13,381 - src.services.data_service - INFO - User profile loaded successfully from file.
+2025-07-14 09:06:13,382 - src.controllers.main_controller - INFO - Starting LinkedIn Job Application Bot with dynamic parameters...
+2025-07-14 09:06:13,382 - src.services.browser_service - INFO - Setting up Safari WebDriver...
+2025-07-14 09:06:14,125 - src.services.browser_service - INFO - WebDriver setup complete.
+2025-07-14 09:06:14,125 - src.controllers.main_controller - INFO - Phase 1: Authentication
+2025-07-14 09:06:14,125 - src.controllers.auth_controller - INFO - Attempting to log in with cookies...
+2025-07-14 09:06:14,125 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com
+2025-07-14 09:06:14,803 - src.utils.helpers - INFO - Pausing for 2.79 seconds...
+2025-07-14 09:06:17,603 - src.services.browser_service - INFO - No cookies file found or driver not initialized.
+2025-07-14 09:06:17,603 - src.controllers.auth_controller - WARNING - Cookie login failed or cookies not valid.
+2025-07-14 09:06:17,603 - src.controllers.auth_controller - INFO - Cookie login failed or cookies not found. Attempting login with credentials...
+2025-07-14 09:06:17,603 - src.controllers.auth_controller - INFO - Logging in with credentials...
+2025-07-14 09:06:17,603 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com/login
+2025-07-14 09:06:18,721 - src.utils.helpers - INFO - Pausing for 3.82 seconds...
+2025-07-14 09:06:22,567 - src.utils.helpers - INFO - Pausing for 0.78 seconds...
+2025-07-14 09:06:23,487 - src.services.browser_service - INFO - Entered text 'pukar.chessdream@gmail.com' into id=username
+2025-07-14 09:06:23,487 - src.utils.helpers - INFO - Pausing for 0.80 seconds...
+2025-07-14 09:06:24,317 - src.utils.helpers - INFO - Pausing for 0.60 seconds...
+2025-07-14 09:06:24,986 - src.services.browser_service - INFO - Entered text 'Ai~/#*C3c'h2_V!' into id=password
+2025-07-14 09:06:24,987 - src.utils.helpers - INFO - Pausing for 1.35 seconds...
+2025-07-14 09:06:26,391 - src.services.browser_service - INFO - Clicked element: css selector=button[type='submit']
+2025-07-14 09:06:26,391 - src.utils.helpers - INFO - Pausing for 1.89 seconds...
+2025-07-14 09:06:28,285 - src.services.browser_service - INFO - URL contains 'linkedin.com/feed' as expected.
+2025-07-14 09:06:28,285 - src.controllers.auth_controller - INFO - Successfully logged in with credentials.
+2025-07-14 09:06:28,639 - src.services.browser_service - INFO - Cookies saved successfully.
+2025-07-14 09:06:28,640 - src.controllers.main_controller - INFO - Phase 2: Job Search and Filtering
+2025-07-14 09:06:28,640 - src.controllers.job_search_controller - INFO - Navigating to jobs page and searching for 'Python Developer' in 'San Francisco, CA'...
+2025-07-14 09:06:28,640 - src.controllers.main_controller - CRITICAL - An unrecoverable error occurred: type object 'Config' has no attribute 'LINKEDIN_JOBS_URL'
+Traceback (most recent call last):
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/main_controller.py", line 147, in run_with_params
+    if not self.job_search_controller.navigate_and_search(job_title, job_location):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/job_search_controller.py", line 19, in navigate_and_search
+    self.browser.navigate_to(Config.LINKEDIN_JOBS_URL)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: type object 'Config' has no attribute 'LINKEDIN_JOBS_URL'
+2025-07-14 09:06:28,754 - src.services.browser_service - INFO - Screenshot saved to /Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/data/logs/fatal_error.png
+2025-07-14 09:06:28,755 - src.services.browser_service - INFO - Quitting WebDriver...
+2025-07-14 09:06:28,971 - src.services.data_service - INFO - Application history saved successfully.
+2025-07-14 09:06:28,972 - src.controllers.main_controller - INFO - Bot execution finished.
+2025-07-14 09:06:28,972 - src.services.job_runner_service - INFO - Job application process completed for job_id: 3554a24f-b48b-4b14-b7b9-f0a9bee89902
+2025-07-14 09:06:28,972 - src.app - INFO - Job application completed for job_id: 3554a24f-b48b-4b14-b7b9-f0a9bee89902
+2025-07-14 09:07:49,189 - src.app - INFO - Started job application process with ID: cf8fe65d-70b6-4fa5-bd35-0aefee229363
+2025-07-14 09:07:49,196 - src.app - INFO - Starting job application for job_id: cf8fe65d-70b6-4fa5-bd35-0aefee229363
+2025-07-14 09:07:49,196 - src.services.job_runner_service - INFO - Starting job application process for job_id: cf8fe65d-70b6-4fa5-bd35-0aefee229363
+2025-07-14 09:07:49,197 - src.services.llm_service - INFO - Setting up Google Gemini LLM...
+2025-07-14 09:07:49,212 - src.services.llm_service - INFO - Google Gemini LLM initialized.
+2025-07-14 09:07:49,212 - src.services.data_service - INFO - User profile loaded successfully from file.
+2025-07-14 09:07:49,212 - src.controllers.main_controller - INFO - Starting LinkedIn Job Application Bot with dynamic parameters...
+2025-07-14 09:07:49,212 - src.services.browser_service - INFO - Setting up Safari WebDriver...
+2025-07-14 09:07:49,807 - src.services.browser_service - INFO - WebDriver setup complete.
+2025-07-14 09:07:49,807 - src.controllers.main_controller - INFO - Phase 1: Authentication
+2025-07-14 09:07:49,808 - src.controllers.auth_controller - INFO - Attempting to log in with cookies...
+2025-07-14 09:07:49,808 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com
+2025-07-14 09:07:50,420 - src.utils.helpers - INFO - Pausing for 2.29 seconds...
+2025-07-14 09:07:52,731 - src.services.browser_service - INFO - Cookies loaded successfully.
+2025-07-14 09:07:52,731 - src.controllers.main_controller - CRITICAL - An unrecoverable error occurred: type object 'Config' has no attribute 'LINKEDIN_FEED_URL'
+Traceback (most recent call last):
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/main_controller.py", line 136, in run_with_params
+    if not self.auth_controller.login():
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/auth_controller.py", line 17, in login
+    if self._login_with_cookies():
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/src/controllers/auth_controller.py", line 29, in _login_with_cookies
+    self.browser.navigate_to(Config.LINKEDIN_FEED_URL)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: type object 'Config' has no attribute 'LINKEDIN_FEED_URL'
+2025-07-14 09:07:52,841 - src.services.browser_service - INFO - Screenshot saved to /Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/data/logs/fatal_error.png
+2025-07-14 09:07:52,841 - src.services.browser_service - INFO - Quitting WebDriver...
+2025-07-14 09:07:53,055 - src.services.data_service - INFO - Application history saved successfully.
+2025-07-14 09:07:53,055 - src.controllers.main_controller - INFO - Bot execution finished.
+2025-07-14 09:07:53,055 - src.services.job_runner_service - INFO - Job application process completed for job_id: cf8fe65d-70b6-4fa5-bd35-0aefee229363
+2025-07-14 09:07:53,055 - src.app - INFO - Job application completed for job_id: cf8fe65d-70b6-4fa5-bd35-0aefee229363
+2025-07-14 09:08:37,728 - src.app - INFO - Started job application process with ID: 1980c5e0-27ff-41aa-b5d0-48b2471c0849
+2025-07-14 09:08:37,732 - src.app - INFO - Starting job application for job_id: 1980c5e0-27ff-41aa-b5d0-48b2471c0849
+2025-07-14 09:08:37,732 - src.services.job_runner_service - INFO - Starting job application process for job_id: 1980c5e0-27ff-41aa-b5d0-48b2471c0849
+2025-07-14 09:08:37,732 - src.services.llm_service - INFO - Setting up Google Gemini LLM...
+2025-07-14 09:08:37,746 - src.services.llm_service - INFO - Google Gemini LLM initialized.
+2025-07-14 09:08:37,746 - src.services.data_service - INFO - User profile loaded successfully from file.
+2025-07-14 09:08:37,746 - src.controllers.main_controller - INFO - Starting LinkedIn Job Application Bot with dynamic parameters...
+2025-07-14 09:08:37,746 - src.services.browser_service - INFO - Setting up Safari WebDriver...
+2025-07-14 09:08:38,346 - src.services.browser_service - INFO - WebDriver setup complete.
+2025-07-14 09:08:38,346 - src.controllers.main_controller - INFO - Phase 1: Authentication
+2025-07-14 09:08:38,346 - src.controllers.auth_controller - INFO - Attempting to log in with cookies...
+2025-07-14 09:08:38,346 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com
+2025-07-14 09:08:38,987 - src.utils.helpers - INFO - Pausing for 3.46 seconds...
+2025-07-14 09:08:42,467 - src.services.browser_service - INFO - Cookies loaded successfully.
+2025-07-14 09:08:42,467 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com/feed
+2025-07-14 09:08:43,542 - src.utils.helpers - INFO - Pausing for 2.52 seconds...
+2025-07-14 09:08:46,070 - src.services.browser_service - INFO - URL contains 'linkedin.com/feed' as expected.
+2025-07-14 09:08:46,071 - src.controllers.auth_controller - INFO - Successfully logged in using cookies.
+2025-07-14 09:08:46,071 - src.controllers.main_controller - INFO - Phase 2: Job Search and Filtering
+2025-07-14 09:08:46,071 - src.controllers.job_search_controller - INFO - Navigating to jobs page and searching for 'Python Developer' in 'San Francisco, CA'...
+2025-07-14 09:08:46,071 - src.utils.helpers - INFO - Pausing for 3.76 seconds...
+2025-07-14 09:09:00,195 - src.services.browser_service - ERROR - Timeout: Element not found or not clickable with css selector=input[aria-label='Search by title, skill, or company'], input[id*='jobs-search-box-keyword']
+2025-07-14 09:09:00,195 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 2 seconds...
+2025-07-14 09:09:12,511 - src.services.browser_service - ERROR - Timeout: Element not found or not clickable with css selector=input[aria-label='Search by title, skill, or company'], input[id*='jobs-search-box-keyword']
+2025-07-14 09:09:12,512 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 4 seconds...
+2025-07-14 09:09:26,551 - src.services.browser_service - ERROR - Timeout: Element not found or not clickable with css selector=input[aria-label='Search by title, skill, or company'], input[id*='jobs-search-box-keyword']
+2025-07-14 09:09:26,551 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 8 seconds...
+2025-07-14 09:09:34,556 - src.utils.helpers - ERROR - Function find_element failed after 3 attempts.
+2025-07-14 09:09:34,557 - src.controllers.job_search_controller - ERROR - Error during job search input or submission: Failed after 3 attempts.
+2025-07-14 09:09:34,851 - src.services.browser_service - INFO - Screenshot saved to /Users/mac/Desktop/allprojects/brandbuilder/new_linkedin_bot/linkedin_job_bot/data/logs/search_fail_exception.png
+2025-07-14 09:09:34,852 - src.controllers.main_controller - CRITICAL - Failed to perform job search. Exiting.
+2025-07-14 09:09:34,852 - src.services.browser_service - INFO - Quitting WebDriver...
+2025-07-14 09:09:35,069 - src.services.data_service - INFO - Application history saved successfully.
+2025-07-14 09:09:35,069 - src.controllers.main_controller - INFO - Bot execution finished.
+2025-07-14 09:09:35,069 - src.services.job_runner_service - INFO - Job application process completed for job_id: 1980c5e0-27ff-41aa-b5d0-48b2471c0849
+2025-07-14 09:09:35,070 - src.app - INFO - Job application completed for job_id: 1980c5e0-27ff-41aa-b5d0-48b2471c0849
+2025-07-14 09:09:53,343 - src.app - INFO - Started job application process with ID: 52104836-9de4-4d93-a6f5-73a5775e9f3a
+2025-07-14 09:09:53,349 - src.app - INFO - Starting job application for job_id: 52104836-9de4-4d93-a6f5-73a5775e9f3a
+2025-07-14 09:09:53,349 - src.services.job_runner_service - INFO - Starting job application process for job_id: 52104836-9de4-4d93-a6f5-73a5775e9f3a
+2025-07-14 09:09:53,349 - src.services.llm_service - INFO - Setting up Google Gemini LLM...
+2025-07-14 09:09:53,365 - src.services.llm_service - INFO - Google Gemini LLM initialized.
+2025-07-14 09:09:53,365 - src.services.data_service - INFO - User profile loaded successfully from file.
+2025-07-14 09:09:53,365 - src.controllers.main_controller - INFO - Starting LinkedIn Job Application Bot with dynamic parameters...
+2025-07-14 09:09:53,365 - src.services.browser_service - INFO - Setting up Safari WebDriver...
+2025-07-14 09:09:53,999 - src.services.browser_service - INFO - WebDriver setup complete.
+2025-07-14 09:09:54,000 - src.controllers.main_controller - INFO - Phase 1: Authentication
+2025-07-14 09:09:54,000 - src.controllers.auth_controller - INFO - Attempting to log in with cookies...
+2025-07-14 09:09:54,000 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com
+2025-07-14 09:09:54,602 - src.utils.helpers - INFO - Pausing for 2.84 seconds...
+2025-07-14 09:09:57,473 - src.services.browser_service - INFO - Cookies loaded successfully.
+2025-07-14 09:09:57,473 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com/feed
+2025-07-14 09:09:58,543 - src.utils.helpers - INFO - Pausing for 2.70 seconds...
+2025-07-14 09:10:01,249 - src.services.browser_service - INFO - URL contains 'linkedin.com/feed' as expected.
+2025-07-14 09:10:01,252 - src.controllers.auth_controller - INFO - Successfully logged in using cookies.
+2025-07-14 09:10:01,252 - src.controllers.main_controller - INFO - Phase 2: Job Search and Filtering
+2025-07-14 09:10:01,252 - src.controllers.job_search_controller - INFO - Navigating to jobs page and searching for 'Python Developer' in 'San Francisco, CA'...
+2025-07-14 09:10:01,252 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com/jobs
+2025-07-14 09:10:01,717 - src.utils.helpers - INFO - Pausing for 3.42 seconds...
+2025-07-14 09:10:05,146 - src.utils.helpers - INFO - Pausing for 3.91 seconds...
+2025-07-14 09:10:09,088 - src.utils.helpers - INFO - Pausing for 0.78 seconds...
+2025-07-14 09:10:09,988 - src.services.browser_service - INFO - Entered text 'Python Developer' into css selector=input[aria-label='Search by title, skill, or company'], input[id*='jobs-search-box-keyword']
+2025-07-14 09:10:09,989 - src.utils.helpers - INFO - Pausing for 1.20 seconds...
+2025-07-14 09:10:11,189 - src.utils.helpers - INFO - Pausing for 1.64 seconds...
+2025-07-14 09:10:12,860 - src.utils.helpers - INFO - Pausing for 0.76 seconds...
+2025-07-14 09:10:13,794 - src.services.browser_service - INFO - Entered text 'San Francisco, CA' into css selector=input[aria-label='City, state, or zip code'], input[id*='jobs-search-box-location']
+2025-07-14 09:10:13,794 - src.utils.helpers - INFO - Pausing for 0.55 seconds...
+2025-07-14 09:10:14,349 - src.utils.helpers - INFO - Pausing for 1.58 seconds...
+2025-07-14 09:10:17,101 - src.services.browser_service - INFO - URL contains 'linkedin.com/jobs/search' as expected.
+2025-07-14 09:10:17,102 - src.controllers.job_search_controller - INFO - Job search initiated successfully.
+2025-07-14 09:10:17,102 - src.utils.helpers - INFO - Pausing for 6.67 seconds...
+2025-07-14 09:10:23,781 - src.controllers.job_search_controller - INFO - Applying 'Easy Apply' filter...
+2025-07-14 09:10:23,811 - src.controllers.job_search_controller - INFO - Found Easy Apply filter button using selector: button[aria-label='Easy Apply filter.']
+2025-07-14 09:10:34,087 - src.services.browser_service - ERROR - Timeout: Element not found or not clickable with css selector=searchFilter_applyWithLinkedin
+2025-07-14 09:10:34,087 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 2 seconds...
+2025-07-14 09:10:46,289 - src.services.browser_service - ERROR - Timeout: Element not found or not clickable with css selector=searchFilter_applyWithLinkedin
+2025-07-14 09:10:46,289 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 4 seconds...
+2025-07-14 09:11:00,546 - src.services.browser_service - ERROR - Timeout: Element not found or not clickable with css selector=searchFilter_applyWithLinkedin
+2025-07-14 09:11:00,547 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 8 seconds...
+2025-07-14 09:11:08,552 - src.utils.helpers - ERROR - Function find_element failed after 3 attempts.
+2025-07-14 09:11:08,552 - src.utils.helpers - WARNING - Attempt failed: Failed after 3 attempts.. Retrying in 2 seconds...
+2025-07-14 09:11:10,559 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 2 seconds...
+2025-07-14 09:11:12,564 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 4 seconds...
+2025-07-14 09:11:16,572 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 8 seconds...
+2025-07-14 09:11:24,577 - src.utils.helpers - ERROR - Function find_element failed after 3 attempts.
+2025-07-14 09:11:24,577 - src.utils.helpers - WARNING - Attempt failed: Failed after 3 attempts.. Retrying in 4 seconds...
+2025-07-14 09:11:28,584 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 2 seconds...
+2025-07-14 09:11:30,594 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 4 seconds...
+2025-07-14 09:11:34,600 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 8 seconds...
+2025-07-14 09:11:42,605 - src.utils.helpers - ERROR - Function find_element failed after 3 attempts.
+2025-07-14 09:11:42,605 - src.utils.helpers - WARNING - Attempt failed: Failed after 3 attempts.. Retrying in 8 seconds...
+2025-07-14 09:11:50,610 - src.utils.helpers - ERROR - Function click_element failed after 3 attempts.
+2025-07-14 09:11:50,610 - src.controllers.job_search_controller - ERROR - Error applying Easy Apply filter: Failed after 3 attempts.
+2025-07-14 09:11:50,614 - src.services.browser_service - ERROR - Failed to take screenshot: Message: 
+
+2025-07-14 09:11:50,614 - src.controllers.main_controller - WARNING - Could not apply Easy Apply filter. Proceeding with all job types.
+2025-07-14 09:11:50,614 - src.controllers.main_controller - INFO - Phase 3: Processing Job Listings and Applying
+2025-07-14 09:11:50,614 - src.controllers.job_search_controller - INFO - Extracting job listings...
+2025-07-14 09:11:50,614 - src.services.browser_service - INFO - Scrolling to the end of the page/element...
+2025-07-14 09:11:50,616 - src.services.browser_service - ERROR - Error during scrolling: Message: 
+
+2025-07-14 09:11:50,621 - src.controllers.job_search_controller - WARNING - No job listing elements found on the page.
+2025-07-14 09:11:50,621 - src.controllers.main_controller - INFO - No job listings found after search and filter. Exiting.
+2025-07-14 09:11:50,621 - src.services.browser_service - INFO - Quitting WebDriver...
+2025-07-14 09:11:50,634 - src.services.data_service - INFO - Application history saved successfully.
+2025-07-14 09:11:50,634 - src.controllers.main_controller - INFO - Bot execution finished.
+2025-07-14 09:11:50,634 - src.services.job_runner_service - INFO - Job application process completed for job_id: 52104836-9de4-4d93-a6f5-73a5775e9f3a
+2025-07-14 09:11:50,635 - src.app - INFO - Job application completed for job_id: 52104836-9de4-4d93-a6f5-73a5775e9f3a
+2025-07-20 15:16:19,112 - src.services.llm_service - INFO - Setting up Google Gemini LLM...
+2025-07-20 15:16:19,122 - src.services.llm_service - INFO - Google Gemini LLM initialized.
+2025-07-20 15:16:19,123 - src.services.data_service - INFO - User profile loaded successfully from file.
+2025-07-20 15:16:19,123 - src.controllers.main_controller - INFO - Starting LinkedIn Job Application Bot...
+2025-07-20 15:16:19,123 - src.services.browser_service - INFO - Setting up Safari WebDriver...
+2025-07-20 15:16:20,138 - src.services.browser_service - INFO - WebDriver setup complete.
+2025-07-20 15:16:20,138 - src.controllers.main_controller - INFO - Phase 1: Authentication
+2025-07-20 15:16:20,138 - src.controllers.auth_controller - INFO - Attempting to log in with cookies...
+2025-07-20 15:16:20,139 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com
+2025-07-20 15:16:20,899 - src.utils.helpers - INFO - Pausing for 2.03 seconds...
+2025-07-20 15:16:22,973 - src.services.browser_service - INFO - Cookies loaded successfully.
+2025-07-20 15:16:22,973 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com/feed
+2025-07-20 15:16:24,541 - src.utils.helpers - INFO - Pausing for 2.70 seconds...
+2025-07-20 15:16:27,252 - src.services.browser_service - INFO - URL contains 'linkedin.com/feed' as expected.
+2025-07-20 15:16:27,253 - src.controllers.auth_controller - INFO - Successfully logged in using cookies.
+2025-07-20 15:16:27,253 - src.controllers.main_controller - INFO - Phase 2: Job Search and Filtering
+2025-07-20 15:16:27,253 - src.controllers.job_search_controller - INFO - Navigating to jobs page and searching for 'Software Engineer' in 'Remote'...
+2025-07-20 15:16:27,253 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com/jobs
+2025-07-20 15:16:27,776 - src.utils.helpers - INFO - Pausing for 2.94 seconds...
+2025-07-20 15:16:30,722 - src.utils.helpers - INFO - Pausing for 4.51 seconds...
+2025-07-20 15:16:35,248 - src.utils.helpers - INFO - Pausing for 0.61 seconds...
+2025-07-20 15:16:36,510 - src.services.browser_service - INFO - Entered text 'Software Engineer' into css selector=input[aria-label='Search by title, skill, or company'], input[id*='jobs-search-box-keyword']
+2025-07-20 15:16:36,511 - src.utils.helpers - INFO - Pausing for 0.96 seconds...
+2025-07-20 15:16:37,470 - src.utils.helpers - INFO - Pausing for 1.98 seconds...
+2025-07-20 15:16:39,471 - src.utils.helpers - INFO - Pausing for 0.75 seconds...
+2025-07-20 15:16:40,279 - src.services.browser_service - INFO - Entered text 'Remote' into css selector=input[aria-label='City, state, or zip code'], input[id*='jobs-search-box-location']
+2025-07-20 15:16:40,279 - src.utils.helpers - INFO - Pausing for 1.03 seconds...
+2025-07-20 15:16:41,307 - src.utils.helpers - INFO - Pausing for 1.27 seconds...
+2025-07-20 15:16:43,666 - src.services.browser_service - INFO - URL contains 'linkedin.com/jobs/search' as expected.
+2025-07-20 15:16:43,666 - src.controllers.job_search_controller - INFO - Job search initiated successfully.
+2025-07-20 15:16:43,666 - src.utils.helpers - INFO - Pausing for 5.32 seconds...
+2025-07-20 15:16:48,992 - src.controllers.job_search_controller - INFO - Applying 'Easy Apply' filter...
+2025-07-20 15:16:49,009 - src.controllers.job_search_controller - INFO - Found Easy Apply filter button using selector: button[aria-label='Easy Apply filter.']
+2025-07-20 15:16:59,568 - src.services.browser_service - ERROR - Timeout: Element not found or not clickable with css selector=searchFilter_applyWithLinkedin
+2025-07-20 15:16:59,570 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 2 seconds...
+2025-07-20 15:17:11,927 - src.services.browser_service - ERROR - Timeout: Element not found or not clickable with css selector=searchFilter_applyWithLinkedin
+2025-07-20 15:17:11,927 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 4 seconds...
+2025-07-20 15:17:12,591 - src.services.browser_service - INFO - Quitting WebDriver...
+2025-07-20 15:17:12,597 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x104defb90>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/BC6F7F5E-2904-4227-ADA0-CD3B407E4AB4
+2025-07-20 15:17:12,599 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x104e04cd0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/BC6F7F5E-2904-4227-ADA0-CD3B407E4AB4
+2025-07-20 15:17:12,600 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x104e06c50>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/BC6F7F5E-2904-4227-ADA0-CD3B407E4AB4
+2025-07-20 15:17:12,602 - src.services.data_service - INFO - Application history saved successfully.
+2025-07-20 15:17:12,602 - src.controllers.main_controller - INFO - Bot execution finished.
+2025-07-20 15:17:12,602 - __main__ - INFO - Application terminated.
+2025-07-20 15:24:29,458 - src.services.llm_service - INFO - Setting up Google Gemini LLM...
+2025-07-20 15:24:29,475 - src.services.llm_service - INFO - Google Gemini LLM initialized.
+2025-07-20 15:24:35,337 - src.app - INFO - Starting job application with CV: Pukar_Khanal_resume (3).docx for job_id: 5d57065d-6a56-4823-b7e5-05ff590cda16
+2025-07-20 15:24:35,337 - src.app - INFO - Started job application process with CV for job_id: 5d57065d-6a56-4823-b7e5-05ff590cda16
+2025-07-20 15:24:35,342 - src.app - INFO - Starting job application with CV for job_id: 5d57065d-6a56-4823-b7e5-05ff590cda16
+2025-07-20 15:24:35,342 - src.services.cv_parser_service - INFO - Parsing CV file: Pukar_Khanal_resume (3).docx
+2025-07-20 15:24:35,348 - src.services.cv_parser_service - INFO - Extracted 4391 characters from CV
+2025-07-20 15:24:37,035 - src.services.cv_parser_service - ERROR - Error parsing CV file Pukar_Khanal_resume (3).docx: cannot access local variable 'json' where it is not associated with a value
+2025-07-20 15:24:37,035 - src.app - ERROR - Job application with CV failed for job_id 5d57065d-6a56-4823-b7e5-05ff590cda16: cannot access local variable 'json' where it is not associated with a value
+2025-07-20 15:25:53,300 - src.services.llm_service - INFO - Setting up Google Gemini LLM...
+2025-07-20 15:25:53,307 - src.services.llm_service - INFO - Google Gemini LLM initialized.
+2025-07-20 15:25:55,787 - src.services.llm_service - INFO - Setting up Google Gemini LLM...
+2025-07-20 15:25:55,794 - src.services.llm_service - INFO - Google Gemini LLM initialized.
+2025-07-20 15:26:01,222 - src.app - INFO - Starting job application with CV: Pukar_Khanal_resume (3).docx for job_id: 25471a63-625a-4f9f-80b2-9b8a7d757e37
+2025-07-20 15:26:01,222 - src.app - INFO - Started job application process with CV for job_id: 25471a63-625a-4f9f-80b2-9b8a7d757e37
+2025-07-20 15:26:01,228 - src.app - INFO - Starting job application with CV for job_id: 25471a63-625a-4f9f-80b2-9b8a7d757e37
+2025-07-20 15:26:01,228 - src.services.cv_parser_service - INFO - Parsing CV file: Pukar_Khanal_resume (3).docx
+2025-07-20 15:26:01,231 - src.services.cv_parser_service - INFO - Extracted 4391 characters from CV
+2025-07-20 15:26:02,920 - src.services.cv_parser_service - ERROR - Error parsing CV with LLM: Invalid argument provided to Gemini: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2025-07-20 15:26:02,921 - src.services.cv_parser_service - ERROR - Error parsing CV file Pukar_Khanal_resume (3).docx: Invalid argument provided to Gemini: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2025-07-20 15:26:02,921 - src.app - ERROR - Job application with CV failed for job_id 25471a63-625a-4f9f-80b2-9b8a7d757e37: Invalid argument provided to Gemini: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2025-07-20 15:27:29,845 - src.services.llm_service - INFO - Setting up Google Gemini LLM...
+2025-07-20 15:27:29,853 - src.services.llm_service - INFO - Google Gemini LLM initialized.
+2025-07-20 15:27:34,420 - src.app - INFO - Starting job application with CV: Pukar_Khanal_resume (3).docx for job_id: ac7c18ec-bf72-495d-a1db-42a740bd8cc7
+2025-07-20 15:27:34,421 - src.app - INFO - Started job application process with CV for job_id: ac7c18ec-bf72-495d-a1db-42a740bd8cc7
+2025-07-20 15:27:34,426 - src.app - INFO - Starting job application with CV for job_id: ac7c18ec-bf72-495d-a1db-42a740bd8cc7
+2025-07-20 15:27:34,426 - src.services.cv_parser_service - INFO - Parsing CV file: Pukar_Khanal_resume (3).docx
+2025-07-20 15:27:34,429 - src.services.cv_parser_service - INFO - Extracted 4391 characters from CV
+2025-07-20 15:27:42,162 - src.services.cv_parser_service - INFO - Successfully parsed CV into structured data
+2025-07-20 15:27:42,163 - src.app - INFO - CV parsed successfully for job_id: ac7c18ec-bf72-495d-a1db-42a740bd8cc7
+2025-07-20 15:27:42,163 - src.services.job_runner_service - INFO - Starting job application process for job_id: ac7c18ec-bf72-495d-a1db-42a740bd8cc7
+2025-07-20 15:27:42,163 - src.services.llm_service - INFO - Setting up Google Gemini LLM...
+2025-07-20 15:27:42,166 - src.services.llm_service - INFO - Google Gemini LLM initialized.
+2025-07-20 15:27:42,167 - src.services.data_service - INFO - User profile loaded successfully from file.
+2025-07-20 15:27:42,168 - src.controllers.main_controller - INFO - Starting LinkedIn Job Application Bot with dynamic parameters...
+2025-07-20 15:27:42,168 - src.services.browser_service - INFO - Setting up Safari WebDriver...
+2025-07-20 15:27:42,915 - src.services.browser_service - INFO - WebDriver setup complete.
+2025-07-20 15:27:42,916 - src.controllers.main_controller - INFO - Phase 1: Authentication
+2025-07-20 15:27:42,916 - src.controllers.auth_controller - INFO - Attempting to log in with cookies...
+2025-07-20 15:27:42,916 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com
+2025-07-20 15:27:43,671 - src.utils.helpers - INFO - Pausing for 3.14 seconds...
+2025-07-20 15:27:46,834 - src.services.browser_service - INFO - Cookies loaded successfully.
+2025-07-20 15:27:46,834 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com/feed
+2025-07-20 15:27:48,256 - src.utils.helpers - INFO - Pausing for 2.87 seconds...
+2025-07-20 15:27:51,133 - src.services.browser_service - INFO - URL contains 'linkedin.com/feed' as expected.
+2025-07-20 15:27:51,133 - src.controllers.auth_controller - INFO - Successfully logged in using cookies.
+2025-07-20 15:27:51,133 - src.controllers.main_controller - INFO - Phase 2: Job Search and Filtering
+2025-07-20 15:27:51,134 - src.controllers.job_search_controller - INFO - Navigating to jobs page and searching for 'Software Engineer' in 'San Francisco, CA'...
+2025-07-20 15:27:51,134 - src.services.browser_service - INFO - Navigating to: https://www.linkedin.com/jobs
+2025-07-20 15:27:51,601 - src.utils.helpers - INFO - Pausing for 2.82 seconds...
+2025-07-20 15:27:54,429 - src.utils.helpers - INFO - Pausing for 3.68 seconds...
+2025-07-20 15:27:58,152 - src.utils.helpers - INFO - Pausing for 0.68 seconds...
+2025-07-20 15:27:59,108 - src.services.browser_service - INFO - Entered text 'Software Engineer' into css selector=input[aria-label='Search by title, skill, or company'], input[id*='jobs-search-box-keyword']
+2025-07-20 15:27:59,108 - src.utils.helpers - INFO - Pausing for 0.58 seconds...
+2025-07-20 15:27:59,695 - src.utils.helpers - INFO - Pausing for 1.30 seconds...
+2025-07-20 15:28:01,040 - src.utils.helpers - INFO - Pausing for 0.81 seconds...
+2025-07-20 15:28:01,941 - src.services.browser_service - INFO - Entered text 'San Francisco, CA' into css selector=input[aria-label='City, state, or zip code'], input[id*='jobs-search-box-location']
+2025-07-20 15:28:01,941 - src.utils.helpers - INFO - Pausing for 1.36 seconds...
+2025-07-20 15:28:03,302 - src.utils.helpers - INFO - Pausing for 1.49 seconds...
+2025-07-20 15:28:06,376 - src.services.browser_service - INFO - URL contains 'linkedin.com/jobs/search' as expected.
+2025-07-20 15:28:06,377 - src.controllers.job_search_controller - INFO - Job search initiated successfully.
+2025-07-20 15:28:06,377 - src.utils.helpers - INFO - Pausing for 6.33 seconds...
+2025-07-20 15:28:12,707 - src.controllers.job_search_controller - INFO - Applying 'Easy Apply' filter...
+2025-07-20 15:28:12,750 - src.controllers.job_search_controller - INFO - Found Easy Apply filter button using selector: button[aria-label='Easy Apply filter.']
+2025-07-20 15:28:23,085 - src.services.browser_service - ERROR - Timeout: Element not found or not clickable with css selector=searchFilter_applyWithLinkedin
+2025-07-20 15:28:23,086 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 2 seconds...
+2025-07-20 15:28:35,248 - src.services.browser_service - ERROR - Timeout: Element not found or not clickable with css selector=searchFilter_applyWithLinkedin
+2025-07-20 15:28:35,248 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 4 seconds...
+2025-07-20 15:28:49,432 - src.services.browser_service - ERROR - Timeout: Element not found or not clickable with css selector=searchFilter_applyWithLinkedin
+2025-07-20 15:28:49,432 - src.utils.helpers - WARNING - Attempt failed: Message: 
+. Retrying in 8 seconds...
+2025-07-20 15:28:57,437 - src.utils.helpers - ERROR - Function find_element failed after 3 attempts.
+2025-07-20 15:28:57,437 - src.utils.helpers - WARNING - Attempt failed: Failed after 3 attempts.. Retrying in 2 seconds...
+2025-07-20 15:28:59,444 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a23e610>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element
+2025-07-20 15:28:59,445 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a245e90>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element
+2025-07-20 15:28:59,446 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a246850>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element
+2025-07-20 15:28:59,447 - src.utils.helpers - WARNING - Attempt failed: HTTPConnectionPool(host='localhost', port=53291): Max retries exceeded with url: /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a247210>: Failed to establish a new connection: [Errno 61] Connection refused')). Retrying in 2 seconds...
+2025-07-20 15:29:01,456 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a247cd0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element
+2025-07-20 15:29:01,457 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a2487d0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element
+2025-07-20 15:29:01,459 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a249290>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element
+2025-07-20 15:29:01,460 - src.utils.helpers - WARNING - Attempt failed: HTTPConnectionPool(host='localhost', port=53291): Max retries exceeded with url: /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a249d50>: Failed to establish a new connection: [Errno 61] Connection refused')). Retrying in 4 seconds...
+2025-07-20 15:29:05,466 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a247750>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element
+2025-07-20 15:29:05,467 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a246ad0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element
+2025-07-20 15:29:05,468 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a245f50>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element
+2025-07-20 15:29:05,469 - src.utils.helpers - WARNING - Attempt failed: HTTPConnectionPool(host='localhost', port=53291): Max retries exceeded with url: /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a2445d0>: Failed to establish a new connection: [Errno 61] Connection refused')). Retrying in 8 seconds...
+2025-07-20 15:29:13,474 - src.utils.helpers - ERROR - Function find_element failed after 3 attempts.
+2025-07-20 15:29:13,474 - src.utils.helpers - WARNING - Attempt failed: Failed after 3 attempts.. Retrying in 4 seconds...
+2025-07-20 15:29:17,480 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a24aa50>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element
+2025-07-20 15:29:17,481 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a24b5d0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element
+2025-07-20 15:29:17,482 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a25c0d0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element
+2025-07-20 15:29:17,483 - src.utils.helpers - WARNING - Attempt failed: HTTPConnectionPool(host='localhost', port=53291): Max retries exceeded with url: /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a25cbd0>: Failed to establish a new connection: [Errno 61] Connection refused')). Retrying in 2 seconds...
+2025-07-20 15:29:19,491 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a25d890>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element
+2025-07-20 15:29:19,492 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a25e410>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element
+2025-07-20 15:29:19,493 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a25eed0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element
+2025-07-20 15:29:19,494 - src.utils.helpers - WARNING - Attempt failed: HTTPConnectionPool(host='localhost', port=53291): Max retries exceeded with url: /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a25fa50>: Failed to establish a new connection: [Errno 61] Connection refused')). Retrying in 4 seconds...
+2025-07-20 15:29:23,501 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a26c890>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element
+2025-07-20 15:29:23,508 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a26d4d0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element
+2025-07-20 15:29:23,509 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a25fd90>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element
+2025-07-20 15:29:23,510 - src.utils.helpers - WARNING - Attempt failed: HTTPConnectionPool(host='localhost', port=53291): Max retries exceeded with url: /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a25f450>: Failed to establish a new connection: [Errno 61] Connection refused')). Retrying in 8 seconds...
+2025-07-20 15:29:31,515 - src.utils.helpers - ERROR - Function find_element failed after 3 attempts.
+2025-07-20 15:29:31,516 - src.utils.helpers - WARNING - Attempt failed: Failed after 3 attempts.. Retrying in 8 seconds...
+2025-07-20 15:29:39,517 - src.utils.helpers - ERROR - Function click_element failed after 3 attempts.
+2025-07-20 15:29:39,517 - src.controllers.job_search_controller - ERROR - Error applying Easy Apply filter: Failed after 3 attempts.
+2025-07-20 15:29:39,520 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a25e650>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/screenshot
+2025-07-20 15:29:39,521 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a25ded0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/screenshot
+2025-07-20 15:29:39,522 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a25d450>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/screenshot
+2025-07-20 15:29:39,524 - src.services.browser_service - ERROR - Failed to take screenshot: HTTPConnectionPool(host='localhost', port=53291): Max retries exceeded with url: /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/screenshot (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a25cd50>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-07-20 15:29:39,524 - src.controllers.main_controller - WARNING - Could not apply Easy Apply filter. Proceeding with all job types.
+2025-07-20 15:29:39,524 - src.controllers.main_controller - INFO - Phase 3: Processing Job Listings and Applying
+2025-07-20 15:29:39,524 - src.controllers.job_search_controller - INFO - Extracting job listings...
+2025-07-20 15:29:39,524 - src.services.browser_service - INFO - Scrolling to the end of the page/element...
+2025-07-20 15:29:39,526 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a23ff10>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element
+2025-07-20 15:29:39,527 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a244310>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element
+2025-07-20 15:29:39,528 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a246090>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element
+2025-07-20 15:29:39,529 - src.services.browser_service - ERROR - Error during scrolling: HTTPConnectionPool(host='localhost', port=53291): Max retries exceeded with url: /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/element (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a246cd0>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-07-20 15:29:39,530 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a247a10>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/elements
+2025-07-20 15:29:39,531 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a24a6d0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/elements
+2025-07-20 15:29:39,532 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a24b9d0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/elements
+2025-07-20 15:29:39,534 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a248510>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/elements
+2025-07-20 15:29:39,534 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a249150>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/elements
+2025-07-20 15:29:39,535 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a247c50>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/elements
+2025-07-20 15:29:39,537 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a2472d0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/elements
+2025-07-20 15:29:39,537 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a244110>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/elements
+2025-07-20 15:29:39,538 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a245d50>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D/elements
+2025-07-20 15:29:39,539 - src.controllers.job_search_controller - WARNING - No job listing elements found on the page.
+2025-07-20 15:29:39,539 - src.controllers.main_controller - INFO - No job listings found after search and filter. Exiting.
+2025-07-20 15:29:39,539 - src.services.browser_service - INFO - Quitting WebDriver...
+2025-07-20 15:29:39,540 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a25cf50>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D
+2025-07-20 15:29:39,540 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a25d550>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D
+2025-07-20 15:29:39,541 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a25e650>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/298CC477-C1EE-4D33-A8FB-6B0866B1FD4D
+2025-07-20 15:29:39,542 - src.services.data_service - INFO - Application history saved successfully.
+2025-07-20 15:29:39,542 - src.controllers.main_controller - INFO - Bot execution finished.
+2025-07-20 15:29:39,542 - src.services.job_runner_service - INFO - Job application process completed for job_id: ac7c18ec-bf72-495d-a1db-42a740bd8cc7
+2025-07-20 15:29:39,542 - src.app - INFO - Job application with CV completed for job_id: ac7c18ec-bf72-495d-a1db-42a740bd8cc7

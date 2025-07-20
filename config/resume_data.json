@@ -1,0 +1,33 @@
+{
+    "name": "Your Name",
+    "email": "your_email@example.com",
+    "phone_number": "+1234567890",
+    "linkedin_profile": "https://www.linkedin.com/in/yourprofile/",
+    "github_profile": "https://github.com/yourgithub",
+    "years_of_experience": 5,
+    "skills": ["Python", "Selenium", "Machine Learning", "Data Analysis", "Cloud Computing"],
+    "education": [
+        {
+            "degree": "Master of Science in Computer Science",
+            "university": "University of Tech",
+            "graduation_year": 2020
+        }
+    ],
+    "work_experience": [
+        {
+            "title": "Senior Software Engineer",
+            "company": "Tech Solutions Inc.",
+            "start_date": "Jan 2022",
+            "end_date": "Present",
+            "responsibilities": [
+                "Led development of scalable web applications.",
+                "Optimized database queries, improving performance by 20%."
+            ]
+        }
+    ],
+    "certifications": [
+        "AWS Certified Solutions Architect",
+        "Google Cloud Professional Data Engineer"
+    ],
+    "short_bio": "Highly motivated and results-driven software engineer with 5 years of experience in developing and deploying full-stack applications. Passionate about leveraging technology to solve complex problems and drive innovation."
+}

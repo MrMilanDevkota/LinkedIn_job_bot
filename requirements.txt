@@ -1,0 +1,14 @@
+selenium
+webdriver-manager
+langchain-google-genai
+python-dotenv
+dataclasses-json
+pydantic   
+typing-extensions
+dotenv
+fastapi
+uvicorn[standard]
+python-multipart
+PyPDF2
+python-docx
+openpyxl

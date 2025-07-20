@@ -1,0 +1,32 @@
+{
+  "personal_info": {
+    "name": "John Doe",
+    "email": "john@example.com",
+    "phone": "+1234567890",
+    "location": "San Francisco, CA",
+    "linkedin": "https://linkedin.com/in/johndoe",
+    "website": "https://johndoe.com"
+  },
+  "experience": [
+    {
+      "company": "Tech Corp",
+      "title": "Senior Software Engineer",
+      "duration": "2020-Present",
+      "description": "Led development of microservices architecture"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Technology",
+      "degree": "Bachelor of Science in Computer Science",
+      "graduation_year": "2018"
+    }
+  ],
+  "skills": ["Python", "JavaScript", "React", "Node.js", "AWS"],
+  "preferences": {
+    "willing_to_relocate": true,
+    "remote_work": true,
+    "salary_range": "$120,000 - $150,000",
+    "visa_sponsorship_required": false
+  }
+} 
